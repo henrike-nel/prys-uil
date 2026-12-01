@@ -12,9 +12,14 @@
       "at": "2026-11-25T14:24:58.611Z",
       "price": 2166.5,
       "inStock": true
+    },
+    {
+      "at": "2026-12-01T22:47:09.515Z",
+      "price": 3095,
+      "inStock": true
     }
   ],
-  "lastCheckedAt": "2026-12-01T02:07:02.465Z",
+  "lastCheckedAt": "2026-12-01T22:47:09.515Z",
   "consecutiveFailures": 0,
   "lastAlertedPrice": 2166.5,
   "issueNumber": 2
