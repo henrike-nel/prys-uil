@@ -1,9 +1,9 @@
 {
   "productId": "akx6KFXmzWUDfMQ-mpxT6",
   "history": [],
-  "lastCheckedAt": "2026-12-10T19:44:51.671Z",
+  "lastCheckedAt": "2026-12-11T10:17:16.041Z",
   "lastError": "HTTP 403",
-  "consecutiveFailures": 70,
+  "consecutiveFailures": 71,
   "cantReadAlerted": true,
   "issueNumber": 4
 }
