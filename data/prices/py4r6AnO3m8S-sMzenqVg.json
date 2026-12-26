@@ -1,9 +1,9 @@
 {
   "productId": "py4r6AnO3m8S-sMzenqVg",
   "history": [],
-  "lastCheckedAt": "2026-12-26T14:55:17.405Z",
+  "lastCheckedAt": "2026-12-26T20:08:52.798Z",
   "lastError": "HTTP 403",
-  "consecutiveFailures": 109,
+  "consecutiveFailures": 110,
   "cantReadAlerted": true,
   "issueNumber": 5
 }
